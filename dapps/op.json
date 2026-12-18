@@ -47,5 +47,12 @@
     "description": "Rubicon is an order book protocol for Ethereum, built on L2 networks to give traders cheap transactions and instant confirmations.",
     "isFavorites": false,
     "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/optimism/rubicon.webp"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/optimism/",
+    "description": "Swap tokens on Optimism. Check the ETH to USDC quote, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]
