@@ -33,5 +33,12 @@
     "link": "https://pump.fun/",
     "isFavorites": false,
     "image": "https://i.postimg.cc/cgZh6gJ5/image-1396.png"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/",
+    "description": "Swap tokens on Solana. Check the SOL to USDC quote, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]
