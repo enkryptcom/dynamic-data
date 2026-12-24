@@ -26,5 +26,12 @@
     "link": "https://app.aave.com/",
     "isFavorites": false,
     "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/icons/aavev3.png"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/avalanche/",
+    "description": "Swap tokens on Avalanche. Check the AVAX to USDC quote, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]

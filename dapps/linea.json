@@ -26,5 +26,12 @@
     "description": "The most capital-efficient DEX, swap any token for any other token on Linea.",
     "isFavorites": false,
     "image": "https://i.postimg.cc/Ff6613c0/image-1453.png"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/linea/",
+    "description": "Swap tokens on Linea. Check the ETH to USDC quote, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]
