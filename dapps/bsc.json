@@ -40,5 +40,12 @@
     "description": "Yield Farm on the GO and watch your MOMO NFTs GROW.",
     "isFavorites": false,
     "image": "https://dashboard-assets.dappradar.com/document/6249/momonftfarmer-dapp-games-bsc-logo-166x166_a5766503c5711a16ec0f2d5b34d05a70.png"
+  },
+  {
+    "title": "Vestrionis",
+    "link": "https://vestrionis.io/vault/",
+    "description": "Fixed-term BNB and USDC liquidity vaults on BNB Smart Chain with soulbound ERC-721 receipts.",
+    "isFavorites": false,
+    "image": "https://vestrionis.io/vestria-icon-512.png"
   }
 ]
