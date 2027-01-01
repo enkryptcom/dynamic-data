@@ -40,5 +40,12 @@
     "description": "Yield Farm on the GO and watch your MOMO NFTs GROW.",
     "isFavorites": false,
     "image": "https://dashboard-assets.dappradar.com/document/6249/momonftfarmer-dapp-games-bsc-logo-166x166_a5766503c5711a16ec0f2d5b34d05a70.png"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/bnb/",
+    "description": "Swap tokens on BNB Chain. Check the BNB to USDC quote, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]

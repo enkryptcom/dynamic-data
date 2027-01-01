@@ -68,5 +68,12 @@
     "link": "https://marginly.com",
     "isFavorites": false,
     "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/icons/marginly.png"
+  },
+  {
+    "title": "Bitpont",
+    "link": "https://www.bitpont.com/swap/arbitrum/",
+    "description": "Swap tokens on Arbitrum. Compare the ETH to USDC estimate, minimum received and fees before signing.",
+    "isFavorites": false,
+    "image": "https://raw.githubusercontent.com/enkryptcom/dynamic-data/main/assets/eth/bitpont.png"
   }
 ]
